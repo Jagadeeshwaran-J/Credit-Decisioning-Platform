@@ -141,23 +141,6 @@ Model trained on UCI Credit Card Default Dataset:
 - **Algorithm**: XGBoost (Gradient Boosting)
 - **Evaluation**: Classification metrics with ROC-AUC scoring
 
-## System Requirements
-
-- **RAM**: Minimum 2GB (4GB+ recommended)
-- **Storage**: 500MB for models and data
-- **OS**: Windows, macOS, or Linux
-
-## Troubleshooting
-
-**Error: "Model files missing"**
-- Run `python train_model.py` to generate model artifacts
-
-**Port 8501 already in use**
-- Run `streamlit run app.py --server.port 8502`
-
-**Slow predictions**
-- Ensure you're using Python 3.8+
-- Consider increasing available RAM
 
 ## Future Enhancements
 
