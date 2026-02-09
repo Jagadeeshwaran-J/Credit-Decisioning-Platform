@@ -39,6 +39,8 @@ Data_Analytics_Dashboard/
     ├── raw/                    # Raw input data
     └── samples/                # Sample/test datasets
 ```
+### DATASET LINK
+https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
 
 ## Installation
 
